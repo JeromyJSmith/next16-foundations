@@ -4,7 +4,7 @@ packages:
 
 catalog:
   '@trpc/client': ^11.7.0
-  '@trpc/server': ^11.7.0
+  '@trpc/server': ^11.8.0
   dotenv: ^17.2.2
   next: 16.0.1-canary.2
   tsdown: ^0.15.5
