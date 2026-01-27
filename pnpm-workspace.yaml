@@ -6,6 +6,6 @@ catalog:
   '@trpc/client': ^11.7.0
   '@trpc/server': ^11.7.0
   dotenv: ^17.2.2
-  next: 16.0.1-canary.2
+  next: 16.1.5
   tsdown: ^0.15.5
   zod: ^4.1.12
