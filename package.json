@@ -31,7 +31,7 @@
 		"@copilotkit/react-ui": "^1.10.6",
 		"@copilotkit/runtime": "^1.10.6",
 		"@copilotkit/sdk-js": "^1.10.6",
-		"@modelcontextprotocol/sdk": "^1.20.2",
+		"@modelcontextprotocol/sdk": "^1.26.0",
 		"@opentelemetry/api": "^1.9.0",
 		"@opentelemetry/sdk-node": "^0.207.0",
 		"@supabase/auth-js": "2.76.2-canary.2",
